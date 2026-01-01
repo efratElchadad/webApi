@@ -1,0 +1,22 @@
+H:\API\MyProject\myModels\obj\Debug\net8.0\myModels.GeneratedMSBuildEditorConfig.editorconfig
+H:\API\MyProject\myModels\obj\Debug\net8.0\myModels.AssemblyInfoInputs.cache
+H:\API\MyProject\myModels\obj\Debug\net8.0\myModels.AssemblyInfo.cs
+H:\API\MyProject\myModels\obj\Debug\net8.0\myModels.csproj.CoreCompileInputs.cache
+H:\API\MyProject\myModels\bin\Debug\net8.0\myModels.deps.json
+H:\API\MyProject\myModels\bin\Debug\net8.0\myModels.dll
+H:\API\MyProject\myModels\bin\Debug\net8.0\myModels.pdb
+H:\API\MyProject\myModels\obj\Debug\net8.0\myModels.dll
+H:\API\MyProject\myModels\obj\Debug\net8.0\refint\myModels.dll
+H:\API\MyProject\myModels\obj\Debug\net8.0\myModels.pdb
+H:\API\MyProject\myModels\obj\Debug\net8.0\ref\myModels.dll
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\myModels\bin\Debug\net8.0\myModels.deps.json
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\myModels\bin\Debug\net8.0\myModels.dll
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\myModels\bin\Debug\net8.0\myModels.pdb
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\myModels\obj\Debug\net8.0\myModels.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\myModels\obj\Debug\net8.0\myModels.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\myModels\obj\Debug\net8.0\myModels.AssemblyInfo.cs
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\myModels\obj\Debug\net8.0\myModels.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\myModels\obj\Debug\net8.0\myModels.dll
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\myModels\obj\Debug\net8.0\refint\myModels.dll
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\myModels\obj\Debug\net8.0\myModels.pdb
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\myModels\obj\Debug\net8.0\ref\myModels.dll

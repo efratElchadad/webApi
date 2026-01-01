@@ -1,0 +1,24 @@
+H:\API\MyProject\FileServices\obj\Debug\net8.0\FileServices.GeneratedMSBuildEditorConfig.editorconfig
+H:\API\MyProject\FileServices\obj\Debug\net8.0\FileServices.AssemblyInfoInputs.cache
+H:\API\MyProject\FileServices\obj\Debug\net8.0\FileServices.AssemblyInfo.cs
+H:\API\MyProject\FileServices\obj\Debug\net8.0\FileServices.csproj.CoreCompileInputs.cache
+H:\API\MyProject\FileServices\bin\Debug\net8.0\FileServices.deps.json
+H:\API\MyProject\FileServices\bin\Debug\net8.0\FileServices.dll
+H:\API\MyProject\FileServices\bin\Debug\net8.0\FileServices.pdb
+H:\API\MyProject\FileServices\obj\Debug\net8.0\FileServices.csproj.AssemblyReference.cache
+H:\API\MyProject\FileServices\obj\Debug\net8.0\FileServices.dll
+H:\API\MyProject\FileServices\obj\Debug\net8.0\refint\FileServices.dll
+H:\API\MyProject\FileServices\obj\Debug\net8.0\FileServices.pdb
+H:\API\MyProject\FileServices\obj\Debug\net8.0\ref\FileServices.dll
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\FileServices\bin\Debug\net8.0\FileServices.deps.json
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\FileServices\bin\Debug\net8.0\FileServices.dll
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\FileServices\bin\Debug\net8.0\FileServices.pdb
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\FileServices\obj\Debug\net8.0\FileServices.csproj.AssemblyReference.cache
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\FileServices\obj\Debug\net8.0\FileServices.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\FileServices\obj\Debug\net8.0\FileServices.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\FileServices\obj\Debug\net8.0\FileServices.AssemblyInfo.cs
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\FileServices\obj\Debug\net8.0\FileServices.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\FileServices\obj\Debug\net8.0\FileServices.dll
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\FileServices\obj\Debug\net8.0\refint\FileServices.dll
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\FileServices\obj\Debug\net8.0\FileServices.pdb
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\FileServices\obj\Debug\net8.0\ref\FileServices.dll

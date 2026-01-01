@@ -1,0 +1,34 @@
+H:\API\MyProject\myServices\obj\Debug\net8.0\myServices.csproj.AssemblyReference.cache
+H:\API\MyProject\myServices\obj\Debug\net8.0\myServices.GeneratedMSBuildEditorConfig.editorconfig
+H:\API\MyProject\myServices\obj\Debug\net8.0\myServices.AssemblyInfoInputs.cache
+H:\API\MyProject\myServices\obj\Debug\net8.0\myServices.AssemblyInfo.cs
+H:\API\MyProject\myServices\obj\Debug\net8.0\myServices.csproj.CoreCompileInputs.cache
+H:\API\MyProject\myServices\bin\Debug\net8.0\myServices.deps.json
+H:\API\MyProject\myServices\bin\Debug\net8.0\myServices.dll
+H:\API\MyProject\myServices\bin\Debug\net8.0\myServices.pdb
+H:\API\MyProject\myServices\bin\Debug\net8.0\myModels.dll
+H:\API\MyProject\myServices\bin\Debug\net8.0\myModels.pdb
+H:\API\MyProject\myServices\obj\Debug\net8.0\myServices.csproj.CopyComplete
+H:\API\MyProject\myServices\obj\Debug\net8.0\myServices.dll
+H:\API\MyProject\myServices\obj\Debug\net8.0\refint\myServices.dll
+H:\API\MyProject\myServices\obj\Debug\net8.0\myServices.pdb
+H:\API\MyProject\myServices\obj\Debug\net8.0\ref\myServices.dll
+H:\API\MyProject\myServices\bin\Debug\net8.0\FileServices.dll
+H:\API\MyProject\myServices\bin\Debug\net8.0\FileServices.pdb
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\myServices\bin\Debug\net8.0\myServices.deps.json
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\myServices\bin\Debug\net8.0\myServices.dll
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\myServices\bin\Debug\net8.0\myServices.pdb
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\myServices\bin\Debug\net8.0\FileServices.dll
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\myServices\bin\Debug\net8.0\myModels.dll
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\myServices\bin\Debug\net8.0\myModels.pdb
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\myServices\bin\Debug\net8.0\FileServices.pdb
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\myServices\obj\Debug\net8.0\myServices.csproj.AssemblyReference.cache
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\myServices\obj\Debug\net8.0\myServices.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\myServices\obj\Debug\net8.0\myServices.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\myServices\obj\Debug\net8.0\myServices.AssemblyInfo.cs
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\myServices\obj\Debug\net8.0\myServices.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\myServices\obj\Debug\net8.0\myServices.csproj.Up2Date
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\myServices\obj\Debug\net8.0\myServices.dll
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\myServices\obj\Debug\net8.0\refint\myServices.dll
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\myServices\obj\Debug\net8.0\myServices.pdb
+C:\Users\USER\Desktop\אפרת אלחדד\MyProject\myServices\obj\Debug\net8.0\ref\myServices.dll

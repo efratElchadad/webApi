@@ -1,0 +1,331 @@
+{
+  "Version": 1,
+  "Hash": "Za3O4CUDhpheKaJ7e3B1hCJfbL3ic/oQv+61KhS/E9M=",
+  "Source": "pizza2",
+  "BasePath": "_content/pizza2",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "pizza2\\wwwroot",
+      "Source": "pizza2",
+      "ContentRoot": "C:\\Users\\USER\\Desktop\\אפרת אלחדד\\MyProject\\pizza2\\wwwroot\\",
+      "BasePath": "_content/pizza2",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\USER\\Desktop\\אפרת אלחדד\\MyProject\\pizza2\\wwwroot\\index.html",
+      "SourceId": "pizza2",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\USER\\Desktop\\אפרת אלחדד\\MyProject\\pizza2\\wwwroot\\",
+      "BasePath": "_content/pizza2",
+      "RelativePath": "index#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "18oh3udu5k",
+      "Integrity": "HwDTNwenIvejXhzLAqYniU1Ta0ilU+11uiXDMSTxqJg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    },
+    {
+      "Identity": "C:\\Users\\USER\\Desktop\\אפרת אלחדד\\MyProject\\pizza2\\wwwroot\\js\\pizza2.js",
+      "SourceId": "pizza2",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\USER\\Desktop\\אפרת אלחדד\\MyProject\\pizza2\\wwwroot\\",
+      "BasePath": "_content/pizza2",
+      "RelativePath": "js/pizza2#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "7wpm4pq2hc",
+      "Integrity": "l9RFBGQUdStuM2/2C/rxlbljuqKXscNUDtygUFXTBdA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\pizza2.js"
+    },
+    {
+      "Identity": "C:\\Users\\USER\\Desktop\\אפרת אלחדד\\MyProject\\pizza2\\wwwroot\\site\\site.css",
+      "SourceId": "pizza2",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\USER\\Desktop\\אפרת אלחדד\\MyProject\\pizza2\\wwwroot\\",
+      "BasePath": "_content/pizza2",
+      "RelativePath": "site/site#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "5ipweew5fc",
+      "Integrity": "47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\site\\site.css"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "index.18oh3udu5k.html",
+      "AssetFile": "C:\\Users\\USER\\Desktop\\אפרת אלחדד\\MyProject\\pizza2\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "889"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HwDTNwenIvejXhzLAqYniU1Ta0ilU+11uiXDMSTxqJg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 05 Dec 2024 14:01:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "18oh3udu5k"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-HwDTNwenIvejXhzLAqYniU1Ta0ilU+11uiXDMSTxqJg="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "C:\\Users\\USER\\Desktop\\אפרת אלחדד\\MyProject\\pizza2\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "889"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HwDTNwenIvejXhzLAqYniU1Ta0ilU+11uiXDMSTxqJg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 05 Dec 2024 14:01:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-HwDTNwenIvejXhzLAqYniU1Ta0ilU+11uiXDMSTxqJg="
+        }
+      ]
+    },
+    {
+      "Route": "js/pizza2.7wpm4pq2hc.js",
+      "AssetFile": "C:\\Users\\USER\\Desktop\\אפרת אלחדד\\MyProject\\pizza2\\wwwroot\\js\\pizza2.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1395"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"l9RFBGQUdStuM2/2C/rxlbljuqKXscNUDtygUFXTBdA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 05 Dec 2024 14:02:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7wpm4pq2hc"
+        },
+        {
+          "Name": "label",
+          "Value": "js/pizza2.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-l9RFBGQUdStuM2/2C/rxlbljuqKXscNUDtygUFXTBdA="
+        }
+      ]
+    },
+    {
+      "Route": "js/pizza2.js",
+      "AssetFile": "C:\\Users\\USER\\Desktop\\אפרת אלחדד\\MyProject\\pizza2\\wwwroot\\js\\pizza2.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1395"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"l9RFBGQUdStuM2/2C/rxlbljuqKXscNUDtygUFXTBdA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 05 Dec 2024 14:02:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-l9RFBGQUdStuM2/2C/rxlbljuqKXscNUDtygUFXTBdA="
+        }
+      ]
+    },
+    {
+      "Route": "site/site.5ipweew5fc.css",
+      "AssetFile": "C:\\Users\\USER\\Desktop\\אפרת אלחדד\\MyProject\\pizza2\\wwwroot\\site\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "0"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 05 Dec 2024 14:50:16 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5ipweew5fc"
+        },
+        {
+          "Name": "label",
+          "Value": "site/site.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU="
+        }
+      ]
+    },
+    {
+      "Route": "site/site.css",
+      "AssetFile": "C:\\Users\\USER\\Desktop\\אפרת אלחדד\\MyProject\\pizza2\\wwwroot\\site\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "0"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 05 Dec 2024 14:50:16 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU="
+        }
+      ]
+    }
+  ]
+}

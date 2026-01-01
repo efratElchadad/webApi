@@ -1,0 +1,29 @@
+[
+    {
+        "name":"shamenet",
+        "id":1,
+        "isGluten":true
+    },
+    {
+        "name":"mutzrela",
+        "id":2,
+        "isGluten":false
+    },
+    {
+        "name":"lafa",
+        "id":3,
+        "isGluten":true
+    },
+    {
+        "name":"yevanit",
+        "id":4,
+        "isGluten":false
+    },
+    {
+        "name":"italkit",
+        "id":5,
+        "isGluten":false
+    }
+]
+
+
